@@ -1,31 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WebGrid Workspace</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-
-  <header>
-    <h1>WebGrid Workspace</h1>
-
-    <form id="add-panel-form">
-      <input
-        type="text"
-        id="url-input"
-        placeholder="Paste URL (e.g. wikipedia.org or YouTube link)..."
-        required
-      >
-      <button type="submit">+ Add</button>
-    </form>
-
-    <span id="panel-count">0 Panels</span>
-  </header>
-
-  <main id="workspace"></main>
-
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGrid Workspace</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
